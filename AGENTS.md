@@ -47,17 +47,21 @@ pushing; wait for the owner's approval of that preview before publication.
 - Show all currently selected 2024+ papers. For 2023 and earlier, retain only
   `fl` (ICCV 2023, Efficient Model Personalization) and `dgneurips21` (NeurIPS
   2021, Adversarial Teacher-Student). Remove all other older works from the page,
-  including the 2022 paper. Current active selection totals 18 papers. Unselected
+  including the 2022 paper. Current active selection totals 19 papers. Unselected
   entries live in `content/archive/`; original assets remain available.
-- Pin ThinkWorld = 1, DreamX = 2, MAWAM = 3, PhysCaP = 4, TT-VidT = 5, Scal3R = 6,
-  ReactVAU = 7, per the owner's latest ordering.
+- Pin ThinkWorld = 1, DreamX = 2, MAWAM = 3, PhysCaP = 4, 3AM = 5, TT-VidT = 6,
+  Scal3R = 7, ReactVAU = 8, per the owner's latest ordering.
   Remaining papers sort newest first, preserving input order within each year.
 - MAWAM uses Preprint 2026 and the Robot Intelligence marker. Preserve its approved
   author URLs; Jing Wang links to https://scholar.google.com/citations?user=cdL5PqgAAAAJ&hl=en.
   Use the owner-provided staging Project URL until a replacement is authorized.
   Its official 6.6-second coordinated towel-folding clip retains the complete
   16:9 frame and source file timeline, with the existing silent-loop controls.
-- ThinkWorld, DreamX and PhysCaP are robotics work and their main-conference
+- DreamX is accepted at ICLR 2027 and retains featured position 2 and its robotics
+  marker. 3AM is accepted at ICLR 2027, placed between PhysCaP and TT-VidT,
+  and belongs to Multimodal AI (robotics: false). December 2026 News announces both.
+  Use 3AM’s latest arXiv title including “Adaptive”; its project page has an older title.
+- ThinkWorld and PhysCaP are robotics work and their main-conference
   submissions are under review. Workshop acceptances must be shown as workshops,
   separate from main venues. ThinkWorld: RoboWM and PTA at NeurIPS 2026. PhysCaP:
   Robot Learning Workshop at NeurIPS 2026 and Agentic Robotics at CoRL 2026.
@@ -66,8 +70,8 @@ pushing; wait for the owner's approval of that preview before publication.
 - On November 4, 2026, the owner authorized DreamX's resource release:
   Project https://cvlab-kaist.github.io/DreamX/, arXiv https://arxiv.org/abs/2611.05377
   and PDF https://arxiv.org/pdf/2611.05377. Its release hold is cleared; Code is pending.
-  All three new entries use the owner-requested “Preprint 2026” badge, with
-  workshop acceptances displayed separately.
+  ThinkWorld and PhysCaP retain the “Preprint 2026” badge. DreamX uses “ICLR 2027”,
+  with its earlier workshop acceptance displayed separately.
 - The owner approved this three-paper preview and authorized publication.
   On October 28, 2026, the owner
   authorized ThinkWorld's release: Project https://thinkworld-project.github.io/,

@@ -1,5 +1,11 @@
 [
   {
+    "id": "iclr-2027-dreamx-3am",
+    "date": "2026-12",
+    "label": "Dec 2026",
+    "html": "Our papers “DreamX” and “3AM” have been accepted to <a href=\"https://iclr.cc/\">ICLR 2027</a>."
+  },
+  {
     "id": "corl-workshops-2026",
     "date": "2026-10",
     "label": "Oct 2026",

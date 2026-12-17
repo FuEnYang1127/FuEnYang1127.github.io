@@ -195,10 +195,10 @@
     "id": "dreamx",
     "featured_order": 2,
     "title": "DreamX: Video Diffusion Model is a Universal Latent Action Learner",
-    "year": 2026,
-    "venue": "Preprint",
-    "venue_full": "Preprint; main-conference manuscript under review.",
-    "main_conference_status": "under_review",
+    "year": 2027,
+    "venue": "ICLR",
+    "venue_full": "International Conference on Learning Representations (ICLR), 2027",
+    "main_conference_status": "accepted",
     "robotics": true,
     "authors": [
       {
@@ -274,7 +274,7 @@
     },
     "sources": {
       "metadata": "https://cvlab-kaist.github.io/DreamX/",
-      "main_conference_status": "Owner confirmed main-conference submission is under review.",
+      "main_conference_status": "Owner confirmed ICLR 2027 main-conference acceptance on December 17, 2026.",
       "workshop_acceptance": "Owner confirmed acceptance to the Scaling H2R workshop at CoRL 2026 on October 29, 2026.",
       "arxiv": "https://arxiv.org/abs/2611.05377"
     },
@@ -391,8 +391,80 @@
     }
   },
   {
-    "id": "ttvidt",
+    "id": "3am",
     "featured_order": 5,
+    "title": "3AM: 3egment Anything with Adaptive Geometric Consistency in Videos",
+    "year": 2027,
+    "venue": "ICLR",
+    "venue_full": "International Conference on Learning Representations (ICLR), 2027",
+    "main_conference_status": "accepted",
+    "robotics": false,
+    "authors": [
+      {
+        "name": "Yang-Che Sun"
+      },
+      {
+        "name": "Cheng Sun",
+        "url": "https://sunset1995.github.io/"
+      },
+      {
+        "name": "Chin-Yang Lin",
+        "url": "https://linjohnss.github.io/"
+      },
+      {
+        "name": "Fu-En Yang"
+      },
+      {
+        "name": "Min-Hung Chen",
+        "url": "https://minhungchen.netlify.app/"
+      },
+      {
+        "name": "Yen-Yu Lin",
+        "url": "https://sites.google.com/site/yylinweb/"
+      },
+      {
+        "name": "Yu-Lun Liu",
+        "url": "https://yulunalexliu.github.io/"
+      }
+    ],
+    "url": "https://jayisaking.github.io/3AM-Page/",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "https://arxiv.org/pdf/2601.08831"
+      },
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2601.08831"
+      },
+      {
+        "label": "Project",
+        "url": "https://jayisaking.github.io/3AM-Page/"
+      }
+    ],
+    "pending_links": [
+      "Code"
+    ],
+    "description": "A promptable online video tracker that combines appearance memory with adaptive 3D geometry to preserve object identity across large viewpoint changes, occlusion, and reappearance, using RGB input alone.",
+    "media": {
+      "image": "assets/media/3am.webp",
+      "width": 1600,
+      "height": 453,
+      "fit": "contain",
+      "alt": "3AM tracks the same chair across changing viewpoints, prompted by a mask, point or box.",
+      "source": "https://jayisaking.github.io/3AM-Page/assets/img/teaser.jpg"
+    },
+    "sources": {
+      "metadata": "https://arxiv.org/abs/2601.08831",
+      "project": "https://jayisaking.github.io/3AM-Page/",
+      "title_note": "Uses the latest arXiv v6 title including Adaptive; the project page retains an earlier title.",
+      "main_conference_status": "Owner confirmed ICLR 2027 acceptance on December 17, 2026.",
+      "category": "Owner requested Multimodal AI, without the Robot Intelligence badge."
+    }
+  },
+  {
+    "id": "ttvidt",
+    "featured_order": 6,
     "title": "TT-VidT: Decoupling the Temporal Axis for Efficient Motion-Centric Video Pretraining",
     "year": 2026,
     "venue": "NeurIPS",
@@ -457,7 +529,7 @@
   },
   {
     "id": "scal3r",
-    "featured_order": 6,
+    "featured_order": 7,
     "title": "Scal3R: Learning Efficient Multi-Relative Pose Query for Scalable Online 3D Reconstruction",
     "year": 2026,
     "venue": "ECCV",
@@ -532,7 +604,7 @@
   },
   {
     "id": "reactvau",
-    "featured_order": 7,
+    "featured_order": 8,
     "title": "ReactVAU: A Slow-Fast Decoupled Framework for Streaming Video Anomaly Understanding",
     "year": 2026,
     "venue": "ECCV",

@@ -64,11 +64,11 @@ Open <http://127.0.0.1:4173>. Stop with Ctrl+C. An occupied port can be changed 
 ```
 
 Use `featured_order` only for explicitly pinned papers: ThinkWorld = 1, DreamX = 2, MAWAM = 3, PhysCaP = 4,
-TT-VidT = 5, Scal3R = 6 and ReactVAU = 7.
+3AM = 5, TT-VidT = 6, Scal3R = 7 and ReactVAU = 8.
 Other papers sort by descending year, with stable input ordering within a year.
 For 2023 and earlier, the active list retains only Efficient Model Personalization
 (ICCV 2023) and Adversarial Teacher-Student (NeurIPS 2021). All other earlier work,
-including 2022, is archived. The current list has 18 papers. The three filters are All (default), Robot Intelligence and Multimodal AI.
+including 2022, is archived. The current list has 19 papers. The three filters are All (default), Robot Intelligence and Multimodal AI.
 `award` is optional. `Fu-En Yang`, including an optional `*`, is automatically bold.
 Author order must match the original paper.
 
@@ -76,9 +76,9 @@ A publication may intentionally have `url: null` and `links: []`; its title then
 renders without a hyperlink, and no empty resource bar appears. For unreleased entries, keep `release_hold: true` until the owner supplies release links.
 The build rejects links on release-held entries. Keep their reference URLs out
 of public content/provenance and use private local notes instead. On release,
-clear the hold, set the public title URL and add verified resources. ThinkWorld,
-DreamX and PhysCaP currently share the owner-requested `Preprint 2026` badge;
-update the venue when the owner confirms a main-conference acceptance.
+clear the hold, set the public title URL and add verified resources. ThinkWorld
+and PhysCaP retain `Preprint 2026`; DreamX and 3AM use `ICLR 2027`, confirmed
+by the owner on December 17, 2026. 3AM is Multimodal AI; DreamX remains robotics.
 `workshops` is a list of `{label, url}` records, rendered on a separate, clearly
 labelled line. Workshop acceptance does not imply main-conference acceptance.
 The owner approved publication of these three entries. DreamX's Project, arXiv
