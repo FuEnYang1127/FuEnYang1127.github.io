@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Build the committed static homepage. Python 3.9+; no dependencies."""
 import argparse
+from datetime import date
 import html
 import hashlib
 from html.parser import HTMLParser
@@ -172,6 +173,16 @@ def render():
     if any(not isinstance(n, int) or n < 1 for n in pinned) or len(pinned) != len(set(pinned)):
         raise ValueError('featured_order must be a unique positive integer')
     pubs.sort(key=lambda p: (p.get('featured_order', 100000), -p['year']))
+    # Reorder only preprint slots; published papers keep their approved positions.
+    preprint_slots = [i for i, pub in enumerate(pubs)
+                      if pub['venue'].casefold() in ('preprint', 'arxiv')]
+    preprints = [pubs[i] for i in preprint_slots]
+    for pub in preprints:
+        if pub.get('arxiv_first_submitted'):
+            date.fromisoformat(pub['arxiv_first_submitted'])
+    preprints.sort(key=lambda pub: pub.get('arxiv_first_submitted', ''), reverse=True)
+    for index, pub in zip(preprint_slots, preprints):
+        pubs[index] = pub
     news.sort(key=lambda n: n['date'], reverse=True)
     visible_since = site['news_visible_since']
     if not re.fullmatch(r'\d{4}-(0[1-9]|1[0-2])', visible_since):

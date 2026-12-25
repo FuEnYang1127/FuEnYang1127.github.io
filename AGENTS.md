@@ -49,12 +49,17 @@ pushing; wait for the owner's approval of that preview before publication.
   2021, Adversarial Teacher-Student). Remove all other older works from the page,
   including the 2022 paper. Current active selection totals 19 papers. Unselected
   entries live in `content/archive/`; original assets remain available.
-- Pin ThinkWorld = 1, MAWAM = 2, PhysCaP = 3, DreamX = 4, 3AM = 5, TT-VidT = 6,
+- Pin MAWAM = 1, ThinkWorld = 2, PhysCaP = 3, DreamX = 4, 3AM = 5, TT-VidT = 6,
   Scal3R = 7, ReactVAU = 8, per the owner's latest ordering.
   Remaining papers sort newest first, preserving input order within each year.
   Keep one continuous list; the owner rejected Preprints/Published Work section
-  headings. Only DreamX moves directly above 3AM; all other papers retain their
-  relative order, including GR00T N1.6 between Fast-ThinkAct and ThinkAct.
+  headings. DreamX remains directly above 3AM. Preprints sort by
+  `arxiv_first_submitted` (verified arXiv v1 date), newest first; revisions do not
+  change their order. Current dates: MAWAM 2026-11-18, ThinkWorld 2026-10-27,
+  PhysCaP 2026-08-21. The builder reorders only preprint slots; all other papers
+  retain their relative order, including GR00T N1.6 between Fast-ThinkAct and ThinkAct.
+  For future preprints record the verified v1 date; unreleased entries without
+  dates follow dated preprints without guessing a release date.
 - MAWAM uses Preprint 2026 and the Robot Intelligence marker. Preserve its approved
   author URLs; Jing Wang links to https://scholar.google.com/citations?user=cdL5PqgAAAAJ&hl=en.
   Use the owner-provided staging Project URL until a replacement is authorized.

@@ -1,7 +1,7 @@
 [
   {
     "id": "thinkworld",
-    "featured_order": 1,
+    "featured_order": 2,
     "title": "ThinkWorld: World Imagination Reinforces Chain-of-Dynamics Reasoning",
     "year": 2026,
     "venue": "Preprint",
@@ -88,11 +88,12 @@
       "workshop_acceptance": "Owner confirmed RoboWM and PTA at NeurIPS 2026.",
       "main_conference_status": "Owner confirmed main-conference submission is under review.",
       "arxiv": "https://arxiv.org/abs/2610.37666"
-    }
+    },
+    "arxiv_first_submitted": "2026-10-27"
   },
   {
     "id": "mawam",
-    "featured_order": 2,
+    "featured_order": 1,
     "title": "MAWAM: A Multi-Agent World-Action Model for Coordinated Manipulation",
     "venue": "Preprint",
     "year": 2026,
@@ -189,7 +190,8 @@
       "metadata": "https://arxiv.org/abs/2611.25105",
       "project": "https://research-staging.nvidia.com/labs/lpr/mawam/",
       "author_links": "Owner approved the proposed author URLs and supplied Jing Wang’s Google Scholar URL on November 20, 2026."
-    }
+    },
+    "arxiv_first_submitted": "2026-11-18"
   },
   {
     "id": "dreamx",
@@ -388,7 +390,8 @@
       "workshop_acceptance": "Project page explicitly lists the 8th Robot Learning Workshop at NeurIPS 2026 and the Workshop on Agentic Robotics at CoRL 2026.",
       "main_conference_status": "Owner confirmed main-conference submission is under review.",
       "code": "https://github.com/physcap/physcap"
-    }
+    },
+    "arxiv_first_submitted": "2026-08-21"
   },
   {
     "id": "3am",

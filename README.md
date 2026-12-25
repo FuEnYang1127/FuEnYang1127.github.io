@@ -63,9 +63,14 @@ Open <http://127.0.0.1:4173>. Stop with Ctrl+C. An occupied port can be changed 
 }
 ```
 
-Use `featured_order` only for explicitly pinned papers: ThinkWorld = 1, MAWAM = 2, PhysCaP = 3, DreamX = 4,
+Use `featured_order` only for explicitly pinned papers: MAWAM = 1, ThinkWorld = 2, PhysCaP = 3, DreamX = 4,
 3AM = 5, TT-VidT = 6, Scal3R = 7 and ReactVAU = 8.
 Other papers sort by descending year, with stable input ordering within a year.
+Within Preprint/arXiv entries, `arxiv_first_submitted` overrides manual ordering:
+use the verified arXiv v1 date in YYYY-MM-DD format, newest first, never a later
+revision date. Only preprint slots are reordered; all published papers retain
+their approved relative order. Entries without a release date follow dated
+preprints in stable order. Do not guess dates for unreleased work.
 For 2023 and earlier, the active list retains only Efficient Model Personalization
 (ICCV 2023) and Adversarial Teacher-Student (NeurIPS 2021). All other earlier work,
 including 2022, is archived. The current list has 19 papers. The three filters are All (default), Robot Intelligence and Multimodal AI.
