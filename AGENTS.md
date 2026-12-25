@@ -49,15 +49,18 @@ pushing; wait for the owner's approval of that preview before publication.
   2021, Adversarial Teacher-Student). Remove all other older works from the page,
   including the 2022 paper. Current active selection totals 19 papers. Unselected
   entries live in `content/archive/`; original assets remain available.
-- Pin ThinkWorld = 1, DreamX = 2, MAWAM = 3, PhysCaP = 4, 3AM = 5, TT-VidT = 6,
+- Pin ThinkWorld = 1, MAWAM = 2, PhysCaP = 3, DreamX = 4, 3AM = 5, TT-VidT = 6,
   Scal3R = 7, ReactVAU = 8, per the owner's latest ordering.
   Remaining papers sort newest first, preserving input order within each year.
+  Keep one continuous list; the owner rejected Preprints/Published Work section
+  headings. Only DreamX moves directly above 3AM; all other papers retain their
+  relative order, including GR00T N1.6 between Fast-ThinkAct and ThinkAct.
 - MAWAM uses Preprint 2026 and the Robot Intelligence marker. Preserve its approved
   author URLs; Jing Wang links to https://scholar.google.com/citations?user=cdL5PqgAAAAJ&hl=en.
   Use the owner-provided staging Project URL until a replacement is authorized.
   Its official 6.6-second coordinated towel-folding clip retains the complete
   16:9 frame and source file timeline, with the existing silent-loop controls.
-- DreamX is accepted at ICLR 2027 and retains featured position 2 and its robotics
+- DreamX is accepted at ICLR 2027 and has featured position 4 directly above 3AM and its robotics
   marker. 3AM is accepted at ICLR 2027, placed between PhysCaP and TT-VidT,
   and belongs to Multimodal AI (robotics: false). December 2026 News announces both.
   Use 3AM’s latest arXiv title including “Adaptive”; its project page has an older title.
